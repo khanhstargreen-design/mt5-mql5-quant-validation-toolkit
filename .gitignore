@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.ex5
+*.log
+.DS_Store
+Thumbs.db
